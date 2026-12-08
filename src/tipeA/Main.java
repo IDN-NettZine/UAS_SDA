@@ -8,8 +8,8 @@ class Node {
 
     public Node(int dt) {
         data = dt;
-        next = this;
-        prev = this;
+        this.next = next;
+        this.prev = prev;
     }
 }
 
@@ -108,6 +108,5 @@ public class Main {
             System.out.println("Posisi harus di tengah list");
         }
 
-        input.close();
     }
 }
